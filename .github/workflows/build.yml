@@ -1,0 +1,24 @@
+name: Build macOS App
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check Swift toolchain
+        run: swift --version
+
+      - name: Build BatteryBar.app
+        run: zsh scripts/build.sh --no-install
+
+      - name: Verify ad-hoc signature
+        run: /usr/bin/codesign --verify --strict --deep build/BatteryBar.app

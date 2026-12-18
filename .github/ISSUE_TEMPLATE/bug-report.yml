@@ -1,0 +1,24 @@
+name: Bug Report
+description: Report a bug or UI issue in BatteryBar
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: macos
+    attributes:
+      label: macOS Version & Mac Model
+      placeholder: "e.g., macOS 15.3 on MacBook Pro 14 M3"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and steps to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: probe_output
+    attributes:
+      label: Output of BatteryBar --probe (optional)
+      render: text

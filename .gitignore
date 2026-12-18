@@ -1,0 +1,9 @@
+build/
+.build/
+.swiftpm/
+.DS_Store
+**/.DS_Store
+Resources/AppIcon.icns
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
