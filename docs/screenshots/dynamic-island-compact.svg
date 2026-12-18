@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="210" viewBox="0 0 760 210">
+  <defs>
+    <clipPath id="frameClip">
+      <rect width="760" height="210" rx="16" ry="16"/>
+    </clipPath>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1e2b"/>
+      <stop offset="50%" stop-color="#132e40"/>
+      <stop offset="100%" stop-color="#0b1824"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="0.2" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#1d5b6e" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0d1e2b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#frameClip)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">
+    <rect width="760" height="210" fill="url(#bgGrad)"/>
+    <rect width="760" height="210" fill="url(#glowL)"/>
+
+    <!-- Section 1: MODO COMPACTO -->
+    <text x="20" y="29" fill="#9ca3af" font-size="10.5" font-weight="600" letter-spacing="1.4">MODO COMPACTO</text>
+
+    <g transform="translate(20, 38)">
+      <rect width="720" height="58" rx="14" fill="#0d1e2a" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+      <path d="M 1 14 Q 1 1 14 1 L 706 1 Q 719 1 719 14 L 719 30 L 1 30 Z" fill="#060b10" fill-opacity="0.58"/>
+      <line x1="1" y1="30" x2="719" y2="30" stroke="#ffffff" stroke-opacity="0.06"/>
+
+      <!-- Left Menu Bar -->
+      <g transform="translate(16, 7)" fill="#f3f4f6">
+        <path d="M9.6 8.2c0-1.6 1.3-2.4 1.4-2.5-.8-1.1-1.9-1.3-2.3-1.3-1-.1-1.9.6-2.4.6s-1.3-.6-2.1-.6c-1.1 0-2.1.6-2.6 1.6-1.1 2-.3 4.9.8 6.5.5.8 1.2 1.7 2 1.6.8 0 1.1-.5 2.1-.5s1.2.5 2.1.5c.9 0 1.4-.8 2-1.6.6-.9.9-1.8.9-1.8 0-.1-1.9-.8-1.9-2.5zM8 3.3c.4-.5.7-1.3.6-2-.6 0-1.4.4-1.8 1-.4.5-.7 1.2-.6 2 .7 0 1.4-.4 1.8-1z"/>
+      </g>
+      <text x="41" y="20" fill="#f9fafb" font-size="13" font-weight="600">Finder</text>
+      <text x="95" y="20" fill="#e5e7eb" font-size="13" font-weight="400">Arquivo</text>
+
+      <!-- Compact Island Notch -->
+      <path d="M 186 1
+               Q 197 1 197 12
+               L 197 22
+               Q 197 34 209 34
+               L 511 34
+               Q 523 34 523 22
+               L 523 12
+               Q 523 1 534 1 Z"
+            fill="#060709"/>
+      <path d="M 197 12 L 197 22 Q 197 34 209 34 L 511 34 Q 523 34 523 22 L 523 12"
+            fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+
+      <!-- Left Wing: Mouse 90% -->
+      <g transform="translate(212, 9)">
+        <rect x="0" y="1" width="9" height="14" rx="4.5" fill="#22c55e"/>
+        <line x1="0" y1="6.5" x2="9" y2="6.5" stroke="#060709" stroke-width="1"/>
+        <line x1="4.5" y1="2.8" x2="4.5" y2="5.2" stroke="#060709" stroke-width="1.2" stroke-linecap="round"/>
+        <text x="15" y="12.5" fill="#ffffff" font-size="12.5" font-weight="700">90%</text>
+      </g>
+
+      <!-- Camera Lens Dot -->
+      <circle cx="360" cy="17" r="4.5" fill="#111827" stroke="#1f2937" stroke-width="1"/>
+      <circle cx="360" cy="17" r="2" fill="#1e3a5f"/>
+
+      <!-- Right Wing: Keyboard 80% -->
+      <g transform="translate(460, 10)">
+        <rect x="0" y="2" width="16" height="10.5" rx="2" fill="#22c55e"/>
+        <g fill="#060709">
+          <rect x="2" y="4" width="2" height="1.5" rx="0.3"/>
+          <rect x="5" y="4" width="2" height="1.5" rx="0.3"/>
+          <rect x="8" y="4" width="2" height="1.5" rx="0.3"/>
+          <rect x="11" y="4" width="3" height="1.5" rx="0.3"/>
+          <rect x="2" y="6.8" width="2.5" height="1.5" rx="0.3"/>
+          <rect x="5.5" y="6.8" width="2" height="1.5" rx="0.3"/>
+          <rect x="8.5" y="6.8" width="2" height="1.5" rx="0.3"/>
+          <rect x="11.5" y="6.8" width="2.5" height="1.5" rx="0.3"/>
+          <rect x="4" y="9.5" width="8" height="1.5" rx="0.4"/>
+        </g>
+        <text x="21" y="11.5" fill="#ffffff" font-size="12.5" font-weight="700">80%</text>
+      </g>
+
+      <!-- Right Menu Bar -->
+      <g transform="translate(555, 8)" stroke="#f3f4f6" stroke-width="1.35" fill="none" stroke-linecap="round">
+        <path d="M1 5.5a9.5 9.5 0 0 1 13 0"/>
+        <path d="M3.5 8a6 6 0 0 1 8 0"/>
+        <path d="M6 10.5a2.5 2.5 0 0 1 3 0"/>
+        <circle cx="7.5" cy="12.5" r="0.8" fill="#f3f4f6" stroke="none"/>
+        <circle cx="35" cy="6.5" r="4.5"/>
+        <line x1="38.2" y1="9.7" x2="42" y2="13.5"/>
+        <rect x="57" y="1" width="12" height="5.2" rx="2.6"/>
+        <circle cx="60" cy="3.6" r="1.4" fill="#f3f4f6" stroke="none"/>
+        <rect x="57" y="8" width="12" height="5.2" rx="2.6"/>
+        <circle cx="66" cy="10.6" r="1.4" fill="#f3f4f6" stroke="none"/>
+      </g>
+      <text x="643" y="20" fill="#f3f4f6" font-size="13" font-weight="500">Sex 09:26</text>
+    </g>
+
+    <!-- Section 2: PULSO LIVE ACTIVITY -->
+    <text x="20" y="122" fill="#9ca3af" font-size="10.5" font-weight="600" letter-spacing="1.4">PULSO LIVE ACTIVITY</text>
+
+    <g transform="translate(20, 131)">
+      <rect width="720" height="58" rx="14" fill="#0d1e2a" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+      <path d="M 1 14 Q 1 1 14 1 L 706 1 Q 719 1 719 14 L 719 30 L 1 30 Z" fill="#060b10" fill-opacity="0.58"/>
+      <line x1="1" y1="30" x2="719" y2="30" stroke="#ffffff" stroke-opacity="0.06"/>
+
+      <!-- Left Menu Bar -->
+      <g transform="translate(16, 7)" fill="#f3f4f6">
+        <path d="M9.6 8.2c0-1.6 1.3-2.4 1.4-2.5-.8-1.1-1.9-1.3-2.3-1.3-1-.1-1.9.6-2.4.6s-1.3-.6-2.1-.6c-1.1 0-2.1.6-2.6 1.6-1.1 2-.3 4.9.8 6.5.5.8 1.2 1.7 2 1.6.8 0 1.1-.5 2.1-.5s1.2.5 2.1.5c.9 0 1.4-.8 2-1.6.6-.9.9-1.8.9-1.8 0-.1-1.9-.8-1.9-2.5zM8 3.3c.4-.5.7-1.3.6-2-.6 0-1.4.4-1.8 1-.4.5-.7 1.2-.6 2 .7 0 1.4-.4 1.8-1z"/>
+      </g>
+      <text x="41" y="20" fill="#f9fafb" font-size="13" font-weight="600">Finder</text>
+      <text x="95" y="20" fill="#e5e7eb" font-size="13" font-weight="400">Arquivo</text>
+
+      <!-- Live Activity Pulse Island -->
+      <path d="M 142 1
+               Q 153 1 153 12
+               L 153 22
+               Q 153 34 165 34
+               L 555 34
+               Q 567 34 567 22
+               L 567 12
+               Q 567 1 578 1 Z"
+            fill="#060709"/>
+      <path d="M 153 12 L 153 22 Q 153 34 165 34 L 555 34 Q 567 34 567 22 L 567 12"
+            fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+
+      <!-- Left Wing: Bolt + Redragon Mouse -->
+      <path d="M174 8.5l-5.5 8.5h4.2l-1.2 6.5 6-9h-4.3z" fill="#4ade80"/>
+      <text x="186" y="21" fill="#ffffff" font-size="12.5" font-weight="600">Redragon Mouse</text>
+
+      <!-- Camera Lens Dot -->
+      <circle cx="360" cy="17" r="4.5" fill="#111827" stroke="#1f2937" stroke-width="1"/>
+      <circle cx="360" cy="17" r="2" fill="#1e3a5f"/>
+
+      <!-- Right Wing: 92% Carregando -->
+      <text x="551" y="21" fill="#4ade80" font-size="12.5" font-weight="700" text-anchor="end">92% Carregando</text>
+
+      <!-- Right Menu Bar -->
+      <g transform="translate(590, 8)" stroke="#f3f4f6" stroke-width="1.35" fill="none" stroke-linecap="round">
+        <circle cx="0" cy="6.5" r="4.5"/>
+        <line x1="3.2" y1="9.7" x2="7" y2="13.5"/>
+        <rect x="22" y="1" width="12" height="5.2" rx="2.6"/>
+        <circle cx="25" cy="3.6" r="1.4" fill="#f3f4f6" stroke="none"/>
+        <rect x="22" y="8" width="12" height="5.2" rx="2.6"/>
+        <circle cx="31" cy="10.6" r="1.4" fill="#f3f4f6" stroke="none"/>
+      </g>
+      <text x="643" y="20" fill="#f3f4f6" font-size="13" font-weight="500">Sex 09:26</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="759" height="209" rx="15.5" ry="15.5" fill="none" stroke="#ffffff" stroke-opacity="0.14"/>
+</svg>
