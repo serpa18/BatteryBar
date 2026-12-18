@@ -37,7 +37,7 @@ Used by receivers such as Redragon Invader Pro (`25A7:FA7E`), Fantech Helios Go 
 
 - **HID Collection:** `0xFF02:0x0002`, `MaxFeatureReportSize >= 17`.
 - **Request:** 17-byte Feature Report `0x08` (`[0x08, 0x04, 0x00..., checksum]`, where `checksum = (0x55 - sum(frame[0..<16])) & 0xFF`).
-- **Response:** Input or Feature Report starting with `0x09` or `0x08`, `r[1] == 0x04`, `r[6]` = level (multiplied by `10` for tenths-encoded devices like `25A7:FA7E`), `r[7] = charging (`0` or `1`).
+- **Response:** Input or Feature Report starting with `0x09` or `0x08`, `r[1] == 0x04`, `r[6]` = level (multiplied by `10` for tenths-encoded devices like `25A7:FA7E`), `r[7]` = charging (`0` or `1`).
 
 ---
 
