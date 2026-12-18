@@ -48,7 +48,7 @@ struct NotchMetrics: Equatable {
         let notchHeight = hasNotch ? topInset : 0
         let collapsedWidth = hasNotch ? rawNotchWidth + 144 : 172
         let collapsedHeight = hasNotch ? max(notchHeight, 32) : 30
-        let pulseWidth = hasNotch ? rawNotchWidth + 210 : 280
+        let pulseWidth = hasNotch ? rawNotchWidth + 244 : 296
         let pulseHeight = hasNotch ? max(notchHeight, 34) : 34
 
         return NotchMetrics(

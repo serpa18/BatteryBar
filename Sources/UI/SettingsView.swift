@@ -46,7 +46,7 @@ struct SettingsView: View {
                 }
                 .tag(SettingsTab.devices)
         }
-        .frame(width: 480, height: 460)
+        .frame(width: 480, height: 575)
     }
 
     private var generalTab: some View {

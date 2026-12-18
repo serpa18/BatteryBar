@@ -3,7 +3,7 @@ import IOKit
 import IOKit.hid
 
 struct HIDDeviceInfo {
-    let hidDevice: IOHIDDevice
+    let hidDevice: IOHIDDevice?
     let vendorID: Int
     let productID: Int
     let locationID: Int
@@ -20,7 +20,36 @@ struct HIDDeviceInfo {
     let usagePairs: [(Int, Int)]
 
     var service: io_service_t {
-        IOHIDDeviceGetService(hidDevice)
+        hidDevice.map(IOHIDDeviceGetService) ?? IO_OBJECT_NULL
+    }
+
+    static func preview(
+        vendorID: Int,
+        productID: Int,
+        locationID: Int = 1,
+        usagePage: Int = 0xFF02,
+        usage: Int = 0x0002,
+        manufacturer: String = "",
+        product: String = "",
+        transport: String = "USB"
+    ) -> HIDDeviceInfo {
+        HIDDeviceInfo(
+            hidDevice: nil,
+            vendorID: vendorID,
+            productID: productID,
+            locationID: locationID,
+            usagePage: usagePage,
+            usage: usage,
+            primaryUsagePage: usagePage,
+            primaryUsage: usage,
+            maxInputReportSize: 17,
+            maxOutputReportSize: 17,
+            maxFeatureReportSize: 8,
+            manufacturer: manufacturer,
+            product: product,
+            transport: transport,
+            usagePairs: [(usagePage, usage)]
+        )
     }
 
     var isPrimaryCollection: Bool {

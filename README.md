@@ -8,6 +8,31 @@ BatteryBar brings live battery percentages for wireless gaming mice, keyboards, 
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/dynamic-island-expanded.svg" alt="BatteryBar Dynamic Island Expanded" width="760" />
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/dynamic-island-compact.svg" alt="BatteryBar Compact & Live Activity Pulse" width="760" />
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="48%">
+      <img src="docs/screenshots/menubar-popover.svg" alt="Menu Bar Popover" width="420" /><br />
+      <sub><strong>Menu Bar & Control Center Popover</strong></sub>
+    </td>
+    <td align="center" width="52%">
+      <img src="docs/screenshots/settings.svg" alt="Native macOS Settings" width="380" /><br />
+      <sub><strong>Native macOS Settings</strong></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Features
 
 - **Dynamic Island around the Camera Notch**

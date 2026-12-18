@@ -215,4 +215,11 @@ final class DeviceManager: ObservableObject {
     static func requestInputMonitoringAccess() -> Bool {
         IOHIDRequestAccess(kIOHIDRequestTypeListenEvent)
     }
+
+    func loadPreviewData(devices: [DetectedPeripheral], states: [String: PeripheralState]) {
+        self.devices = devices
+        self.states = states
+        self.needsInputMonitoringPermission = false
+        self.isRefreshing = false
+    }
 }

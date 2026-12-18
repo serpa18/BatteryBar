@@ -8,6 +8,31 @@ O **BatteryBar** exibe a porcentagem de bateria em tempo real de mouses, teclado
 
 ---
 
+## Capturas de Tela
+
+<p align="center">
+  <img src="docs/screenshots/dynamic-island-expanded.svg" alt="Ilha Dinâmica do BatteryBar Expandida" width="760" />
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/dynamic-island-compact.svg" alt="Modo Compacto e Pulso Live Activity" width="760" />
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="48%">
+      <img src="docs/screenshots/menubar-popover.svg" alt="Popover na Barra de Menus" width="420" /><br />
+      <sub><strong>Barra de Menus e Popover estilo Central de Controle</strong></sub>
+    </td>
+    <td align="center" width="52%">
+      <img src="docs/screenshots/settings.svg" alt="Ajustes Nativos do macOS" width="380" /><br />
+      <sub><strong>Ajustes Nativos do macOS</strong></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Recursos
 
 - **Ilha Dinâmica integrada à câmera (Notch)**

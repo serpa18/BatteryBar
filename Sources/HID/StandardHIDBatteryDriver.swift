@@ -7,8 +7,8 @@ struct StandardHIDBatteryDriver: BatteryDriver {
     let connection: ConnectionType = .rf24
 
     func matches(_ info: HIDDeviceInfo) -> Bool {
-        guard !info.isInternal, info.isPrimaryCollection else { return false }
-        return Self.batteryElements(in: info.hidDevice).isEmpty == false
+        guard !info.isInternal, info.isPrimaryCollection, let hidDevice = info.hidDevice else { return false }
+        return Self.batteryElements(in: hidDevice).isEmpty == false
     }
 
     func displayName(for info: HIDDeviceInfo) -> String {
